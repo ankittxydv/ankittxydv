@@ -32,5 +32,5 @@
 ---
 
 ## 📫 Connect with Me
-- LinkedIn: https://linkedin.com/in/your-link
+- LinkedIn: www.linkedin.com/in/ankityadav03/
 - Email: ankitxydv26@gmail.com
