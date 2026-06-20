@@ -1,6 +1,6 @@
 # Hi, I'm Ankit Yadav 👋
 
-🎓 BCA Student | 💻 MERN Stack Developer  
+ 💻 MERN Stack Developer  
 🚀 Building real-world full-stack projects  
 📍 India | Open to Internships  
 
